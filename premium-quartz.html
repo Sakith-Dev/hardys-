@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Quartz & Granite | Hardys Building Materials</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css?v=1.1">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Hardys Logo" class="logo-img">
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <i data-lucide="menu"></i>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="index.html#applications">Applications</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-bg">
+            <img src="assets/Engineered Quartz.png?v=3" alt="Construction Quartz" class="hero-img active">
+            <div class="hero-overlay" style="background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text-box fade-up">
+                <p class="tagline">Premium Materials</p>
+                <h1 class="hero-title" style="font-size: 3.5rem;">Construction Quartz & Granite</h1>
+                <p class="hero-subtitle">Discover unparalleled durability and timeless beauty with our extensive range of engineered quartz and natural granite surfaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Quartz & Granite Block (From Original Index) -->
+    <section id="about" class="section about-section" style="padding-bottom: 2rem;">
+        <div class="container">
+            <div class="about-materials-block fade-up">
+                <h2 class="section-title">ABOUT QUARTZ & GRANITE</h2>
+                <div class="about-text-content">
+                    <p>Quartz and granite are among the most durable and versatile surface materials used in modern construction.</p>
+                </div>
+
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <img src="assets/Engineered Quartz.png" alt="Engineered Quartz" class="material-img">
+                        <p><strong>Engineered Quartz</strong> is manufactured by combining natural quartz aggregates with high-quality resins and pigments to form strong, non-porous slabs.</p>
+                    </div>
+                    <div class="material-card">
+                        <img src="assets/Granite.png" alt="Granite" class="material-img">
+                        <p><strong>Granite</strong>, a natural stone, is prized for its unique patterns, strength, and timeless appeal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colour Collections (From Original Index) -->
+    <section id="collections" class="section collections-section collections-dark">
+        <div class="container">
+            <div class="section-header center fade-up">
+                <h2 class="section-title light">COLOUR COLLECTION</h2>
+                <div class="title-underline center"></div>
+                <p class="section-desc light">Our colour collection is thoughtfully curated into three distinctive packages, designed to suit a wide range of design preferences and project requirements.</p>
+            </div>
+
+            <div class="collection-tabs fade-in">
+                <button class="tab-btn active" onclick="openTab(event, 'bronze')">Bronze Collection</button>
+                <button class="tab-btn" onclick="openTab(event, 'silver')">Silver Collection</button>
+                <button class="tab-btn" onclick="openTab(event, 'gold')">Gold Collection</button>
+            </div>
+
+            <!-- Bronze Collection -->
+            <div id="bronze" class="collection-content active fade-in">
+                <div class="collection-intro">
+                    <h3 class="collection-name light">BRONZE COLLECTION</h3>
+                    <p class="collection-desc light">A practical and stylish range featuring timeless tones ideal for everyday living. The Bronze Collection offers reliable performance with clean, minimalist aesthetics, making it a perfect choice for functional residential and light commercial spaces.</p>
+                </div>
+                <div class="color-grid">
+                    <div class="color-card">
+                        <img src="assets/classic white.png" alt="Classic White" class="color-swatch-img">
+                        <p class="swatch-name">Classic White</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/classic black.png" alt="Classic Black" class="color-swatch-img">
+                        <p class="swatch-name">Classic Black</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Classic Beige.png" alt="Classic Beige" class="color-swatch-img">
+                        <p class="swatch-name">Classic Beige</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Classic grey.png" alt="Classic Grey" class="color-swatch-img">
+                        <p class="swatch-name">Classic Grey</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Silver Collection -->
+            <div id="silver" class="collection-content fade-in">
+                <div class="collection-intro">
+                    <h3 class="collection-name light">SILVER COLLECTION</h3>
+                    <p class="collection-desc light">Blending refined elegance with modern appeal, the Silver Collection introduces balanced colours and subtle textures that enhance contemporary interiors. This range is ideal for projects that seek both visual sophistication and long-lasting practicality.</p>
+                </div>
+                <div class="color-grid">
+                    <div class="color-card">
+                        <img src="assets/Classic Beige.png" alt="Desert Beige" class="color-swatch-img">
+                        <p class="swatch-name">Desert Beige</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Cocoa Brown.png" alt="Cocoa Brown" class="color-swatch-img">
+                        <p class="swatch-name">Cocoa Brown</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Platinum Grey.png" alt="Platinum Grey" class="color-swatch-img">
+                        <p class="swatch-name">Platinum Grey</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Steel Grey.png" alt="Steel Grey" class="color-swatch-img">
+                        <p class="swatch-name">Steel Grey</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/quartz stone.png" alt="Stone" class="color-swatch-img">
+                        <p class="swatch-name">Stone</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/grey stone.png" alt="Grey Stone" class="color-swatch-img">
+                        <p class="swatch-name">Grey Stone</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/pure white.png" alt="Pure White" class="color-swatch-img">
+                        <p class="swatch-name">Pure White</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/almond stone.png" alt="Almond Stone" class="color-swatch-img">
+                        <p class="swatch-name">Almond Stone</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/white luxe.png" alt="White Luxe" class="color-swatch-img">
+                        <p class="swatch-name">White Luxe</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Snow White.png" alt="Snow White" class="color-swatch-img">
+                        <p class="swatch-name">Snow White</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Galaxy White.png" alt="Galaxy White" class="color-swatch-img">
+                        <p class="swatch-name">Galaxy White</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gold Collection -->
+            <div id="gold" class="collection-content fade-in">
+                <div class="collection-intro">
+                    <h3 class="collection-name light">GOLD COLLECTION</h3>
+                    <p class="collection-desc light">The pinnacle of luxury within the Hardys range, the Gold Collection showcases premium finishes and rich tones designed to elevate high-end residential and commercial environments. Crafted for statement spaces, this collection reflects exclusivity, elegance, and superior design presence.</p>
+                </div>
+                <div class="color-grid">
+                    <div class="color-card">
+                        <img src="assets/Fire Flame.png" alt="Fire Flame" class="color-swatch-img">
+                        <p class="swatch-name">Fire Flame</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Thick Gold.png" alt="Thick Gold" class="color-swatch-img">
+                        <p class="swatch-name">Thick Gold</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/dusty ash.png" alt="Dusty Ash" class="color-swatch-img">
+                        <p class="swatch-name">Dusty Ash</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Silver Line.png" alt="Silver Line" class="color-swatch-img">
+                        <p class="swatch-name">Silver Line</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/thick grey.png" alt="Thich Grey" class="color-swatch-img">
+                        <p class="swatch-name">Thich Grey</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/gold line.png" alt="Gold Line" class="color-swatch-img">
+                        <p class="swatch-name">Gold Line</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Black Canvas.png" alt="Black Canvas" class="color-swatch-img">
+                        <p class="swatch-name">Black Canvas</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/gold rush.png" alt="Gold Rush" class="color-swatch-img">
+                        <p class="swatch-name">Gold Rush</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Grey Ciaco.png" alt="Grey Ciaco" class="color-swatch-img">
+                        <p class="swatch-name">Grey Ciaco</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Spring White.png" alt="Spring White" class="color-swatch-img">
+                        <p class="swatch-name">Spring White</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Silver Water.png" alt="Silver Water" class="color-swatch-img">
+                        <p class="swatch-name">Silver Water</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Smoky Gray.png" alt="Smoky Gray" class="color-swatch-img">
+                        <p class="swatch-name">Smoky Gray</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Ivory Glanz.png" alt="Ivory Glanz" class="color-swatch-img">
+                        <p class="swatch-name">Ivory Glanz</p>
+                    </div>
+                    <div class="color-card">
+                        <img src="assets/Rich Black.png" alt="Rich Black" class="color-swatch-img">
+                        <p class="swatch-name">Rich Black</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="disclaimer fade-up light">Note: Product images and colors are for illustration. Actual colors may vary.</p>
+
+            <div class="specs-performance-block fade-up light">
+                <div class="specs-content">
+                    <h3 class="specs-title light">PRODUCT SPECIFICATIONS</h3>
+                    <ul class="specs-list light">
+                        <li><strong>Thickness Options:</strong> 15mm | 20mm</li>
+                        <li><strong>Finishes Available:</strong> Gloss | Matte</li>
+                        <li><strong>Edge Profiles:</strong> Bevel, Bullnose, Ogee, Pencil, Miter (customizable by fabricators)</li>
+                        <li><strong>Surface Type:</strong> Quartz & Natural Granite</li>
+                    </ul>
+                </div>
+                
+                <div class="performance-content mt-4 fade-up" style="transition-delay: 0.1s">
+                    <h3 class="specs-title light">TECHNICAL PERFORMANCE (TYPICAL)</h3>
+                    <table class="performance-table light">
+                        <tbody>
+                            <tr>
+                                <td><strong>Scratch Resistance</strong></td>
+                                <td>High (Mohs Scale 6-7)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Water Absorption</strong></td>
+                                <td>Very Low (Non-Porous)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Heat Resistance</strong></td>
+                                <td>Suitable for kitchen applications</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Chemical Resistance</strong></td>
+                                <td>Resistant to common household chemicals</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Flexural Strength</strong></td>
+                                <td>Suitable for heavy-use installations</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="table-disclaimer light">(Technical values may vary depending on material selection)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info fade-up">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <div class="title-underline"></div>
+                    <p class="mb-4">Contact us today to discuss your premium surface requirements or to request a quote.</p>
+                    
+                    <div class="info-item">
+                        <div class="icon-m"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Hardys Building Materials (PVT) Ltd<br>
+                               15B1/1 Temple Road<br>
+                               Kalubovila, Dehiwala<br>
+                               Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon-m"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+94 70 461 3509</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon-m"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:hardyslanka@gmail.com">hardyslanka@gmail.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-card fade-up" style="transition-delay: 0.2s">
+                    <form class="contact-form">
+                        <h3>Send Inquiry</h3>
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.png" alt="Hardys Logo" class="logo-img footer-logo">
+                    </a>
+                    <p>Built on Strength. Designed for Life.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="index.html#applications">Applications</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-connect">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hardys Building Materials (PVT) Ltd. All Rights Reserved. | powerd by vebora creations</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
